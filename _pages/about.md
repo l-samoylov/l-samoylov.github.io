@@ -28,14 +28,14 @@ latest_posts:
 
 Hello! 👋 My name is Lisa Samoylov, but my full name is Elisaveta Samoylov. Currently, I’m a Master’s student at Carnegie Mellon in the Machine Learning Department.
 
-My research interests span **machine learning**, **NLP**, **automated reasoning**, **LLM agents**, **reinforcement learning**, and **formal verification**, with a particular interest in developing reliable and verifiable AI systems.
+My research interests broadly span **machine learning**, **natural language processing**,  and **automated reasoning**. **reinforcement learning**. I am particularly interested in leveraging reinforcement learning, structured representations, and verification to improve the reasoning, decision-making, and reliability of AI systems.
 
 I'm always happy to connect and discuss research opportunities!
 
 {% details A little bit more about me... %}
-At Dartmouth, I worked with [Prof. Soroush Vosoughi](https://faculty-directory.dartmouth.edu/soroush-vosoughi) on learned representations and search for automated theorem proving. More recently, I was fortunate to work with [Dr. Yao Fehlis](https://www.kungfu.ai/person/yao-fehlis) at [KUNGFU.AI](https://www.kungfu.ai/), exploring how inference-time verifier feedback can improve LLM generation for structured outputs, like JSON.
+At Dartmouth, I was fortunate to be advised by [Prof. Soroush Vosoughi](https://faculty-directory.dartmouth.edu/soroush-vosoughi) on learned representations and search for automated theorem proving. More recently, I worked with [Dr. Yao Fehlis](https://www.kungfu.ai/person/yao-fehlis) at [KUNGFU.AI](https://www.kungfu.ai/), exploring how inference-time verifier feedback can improve LLM generation for structured outputs, like JSON.
 
 Along the way, I've also built demand forecasting systems and implemented deep learning systems from scratch.
 
-I'm also a huge fan of SNL and love running 👟. 
+Outside of research, I'm a huge fan of Saturday Night Live (SNL) and love running 👟. 
 {% enddetails %}
